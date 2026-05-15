@@ -1,0 +1,4 @@
+- lointain = quelques vagues souvenirs, flash, ou émotions.
+- flou = des bribes du scénario vous reviennent
+- vague = vous vous souvenez d'actions et de quelques personnages sans vous rappeler de toutes les action intermédiaires.
+- Limpide = vous vous rappelez de tout ce qu'il s'est passé dans les moindres détails, mêmes ceux auxquels vous n'aviez pas fait attention pendant le rêve.
